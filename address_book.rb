@@ -19,7 +19,7 @@ class Contact
     @phone   = phone
     @email   = email
     @address = address
-    @date    = date  # stored as an integer, e.g. YYYYMMDD
+    @date    = date  # stored as an integer
   end
 
   # Returns true if the contact's name or date matches the query string
