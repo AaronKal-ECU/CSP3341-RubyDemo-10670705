@@ -1,8 +1,8 @@
 # =============================================================================
 # Address Book - Command Line Application in Ruby
 # Proposed and Designed in Ruby 4.0.3 on Friday 27th of March, 2026
-# by Aaron KALAJI, 3rd year Software Engineering Student
-# SN: 10670705, ECU JOONDALUP CAMPUS
+# by Aaron Mark Kalaji, 3rd year Software Engineering Student
+# ECU Joondalup campus
 # =============================================================================
 
 require 'json'

@@ -1,5 +1,5 @@
 # CSP3341 - Ruby Demo
-# Aaron Kalaji 10670705
+# Aaron Mark Kalaji
 
 puts "Hello, Ruby!"
 puts "Version: #{RUBY_VERSION}"
